@@ -1,25 +1,25 @@
 class Clincalc < Formula
   desc "Open, auditable clinical calculators: a serde-only scoring engine plus the `clincalc` CLI and loopback REST API in one crate."
-  homepage "https://github.com/ohtf/clincalc"
-  version "0.5.0"
+  homepage "https://ohtf.github.io/clincalc/"
+  version "0.6.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ohtf/clincalc/releases/download/v0.5.0/clincalc-aarch64-apple-darwin.tar.xz"
-      sha256 "cbd322300c948ae2b75474f8673e10794fc5bcfe37bd0ac887b650ffa63fbec3"
+      url "https://github.com/ohtf/clincalc/releases/download/v0.6.0/clincalc-aarch64-apple-darwin.tar.xz"
+      sha256 "9f2129e88843c3d2125c497b40632bbe126441478eea24a07fcc64fcc3452529"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ohtf/clincalc/releases/download/v0.5.0/clincalc-x86_64-apple-darwin.tar.xz"
-      sha256 "d28a53610a992860e0a4e0af3f8aee4bb7e60fe208363e26a71da464d7de8d15"
+      url "https://github.com/ohtf/clincalc/releases/download/v0.6.0/clincalc-x86_64-apple-darwin.tar.xz"
+      sha256 "1382208f3512ce87c2f1dbbdd4d8afcd31ce9521f906ca76eac01c86d5117c09"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ohtf/clincalc/releases/download/v0.5.0/clincalc-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "0c5aaa905f16c1d894cfe2b0c39c32c25d3284f5c2060df6fbb7e1478d3471f5"
+      url "https://github.com/ohtf/clincalc/releases/download/v0.6.0/clincalc-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "415327d3636ce9d00524d30d25b65ded15f3be6d93fac6e20d8c5ce843867684"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ohtf/clincalc/releases/download/v0.5.0/clincalc-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "f7dc484927d5640af39e0f7aea43c4960eaa029e39116df3e3fe321d3491e192"
+      url "https://github.com/ohtf/clincalc/releases/download/v0.6.0/clincalc-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "7e2d4cd31f9b558315c4da80c1e2016f5a3ddbaf80bd58032c802d2851f40a6d"
     end
   end
   license all_of: ["AGPL-3.0-or-later", "LGPL-3.0-or-later"]
