@@ -1,25 +1,25 @@
 class Clincalc < Formula
   desc "Open, auditable clinical calculators: a serde-only scoring engine plus the `clincalc` CLI and loopback REST API in one crate."
   homepage "https://ohtf.github.io/clincalc/"
-  version "0.6.0"
+  version "0.6.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ohtf/clincalc/releases/download/v0.6.0/clincalc-aarch64-apple-darwin.tar.xz"
-      sha256 "9f2129e88843c3d2125c497b40632bbe126441478eea24a07fcc64fcc3452529"
+      url "https://github.com/ohtf/clincalc/releases/download/v0.6.1/clincalc-aarch64-apple-darwin.tar.xz"
+      sha256 "52781c7a641e7dd0a5b4a51f87f531e22722a215966562508f4d7dae922932ba"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ohtf/clincalc/releases/download/v0.6.0/clincalc-x86_64-apple-darwin.tar.xz"
-      sha256 "1382208f3512ce87c2f1dbbdd4d8afcd31ce9521f906ca76eac01c86d5117c09"
+      url "https://github.com/ohtf/clincalc/releases/download/v0.6.1/clincalc-x86_64-apple-darwin.tar.xz"
+      sha256 "2424c07c67ac07df98325ecfd198b32f9bccc1bdf19adf62478f3492e1484155"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ohtf/clincalc/releases/download/v0.6.0/clincalc-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "415327d3636ce9d00524d30d25b65ded15f3be6d93fac6e20d8c5ce843867684"
+      url "https://github.com/ohtf/clincalc/releases/download/v0.6.1/clincalc-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "38d26d48b76493aa4c02303af9d81a413cb15afa1028d2b1497f585bd28cb494"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ohtf/clincalc/releases/download/v0.6.0/clincalc-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "7e2d4cd31f9b558315c4da80c1e2016f5a3ddbaf80bd58032c802d2851f40a6d"
+      url "https://github.com/ohtf/clincalc/releases/download/v0.6.1/clincalc-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "94b3c6a767fc4d00b34546a8f9bed2cf4f252e7183e3f6e7c530ccf1cf472e29"
     end
   end
   license all_of: ["AGPL-3.0-or-later", "LGPL-3.0-or-later"]
